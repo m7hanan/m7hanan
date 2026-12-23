@@ -1,0 +1,501 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 454" width="850" height="454" fill="none">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="850" y2="454" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes floatTile {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .tile { animation: floatTile 3.4s ease-in-out infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s step-end infinite; }
+    .spin-slow { animation: spin 10s linear infinite; }
+    .spin-fast { animation: spin 3.2s linear infinite; }
+  </style>
+  <rect x="2" y="2" width="846" height="450" rx="14" fill="url(#panelBg)" stroke="#30363D" stroke-width="1.2"/>
+
+  <g transform="translate(24, 22)">
+    <circle cx="5" cy="7" r="3.5" fill="#58A6FF" class="pulse"/>
+    <text x="16" y="11" fill="#58A6FF" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">LANGUAGES &amp; SYSTEMS</text>
+    <line x1="215" y1="7" x2="800" y2="7" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+
+  <g transform="translate(24, 46)">
+    <g class="tile" style="animation-delay:0.0s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#F74C00" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#F74C00" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <g class="spin-slow" style="transform-origin:12px 12px">
+            <circle cx="12" cy="12" r="7.5" stroke="#F74C00" stroke-width="2" stroke-dasharray="3.2 2.2"/>
+          </g>
+          <circle cx="12" cy="12" r="4" fill="#F74C00" fill-opacity="0.2" stroke="#F74C00" stroke-width="1.5"/>
+          <text x="12" y="14.5" text-anchor="middle" fill="#F74C00" font-size="7.5" font-weight="800" class="mono">R</text>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Rust</text>
+    </g>
+  </g>
+
+  <g transform="translate(140, 46)">
+    <g class="tile" style="animation-delay:0.18s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#00599C" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#00599C" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#00599C" fill-opacity="0.22" stroke="#3B82F6" stroke-width="1.6"/>
+          <text x="12" y="14.5" text-anchor="middle" fill="#60A5FA" font-size="7.5" font-weight="800" class="mono">C++</text>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">C++17</text>
+    </g>
+  </g>
+
+  <g transform="translate(256, 46)">
+    <g class="tile" style="animation-delay:0.36s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#A8B9CC" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#A8B9CC" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#A8B9CC" fill-opacity="0.16" stroke="#A8B9CC" stroke-width="1.6"/>
+          <text x="12" y="15" text-anchor="middle" fill="#E2E8F0" font-size="9.5" font-weight="800" class="mono">C</text>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">C</text>
+    </g>
+  </g>
+
+  <g transform="translate(372, 46)">
+    <g class="tile" style="animation-delay:0.54s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#FFD43B" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#FFD43B" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="6" y="3" width="9" height="8" rx="3" fill="#3776AB"/>
+          <rect x="9" y="13" width="9" height="8" rx="3" fill="#FFD43B"/>
+          <circle cx="9" cy="6" r="1.2" fill="#0D1117"/>
+          <circle cx="15" cy="18" r="1.2" fill="#0D1117"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Python</text>
+    </g>
+  </g>
+
+  <g transform="translate(488, 46)">
+    <g class="tile" style="animation-delay:0.72s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#FCC624" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#FCC624" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="3" y="4" width="18" height="16" rx="3" fill="#FCC624" fill-opacity="0.14" stroke="#FCC624" stroke-width="1.5"/>
+          <path d="M7 9.5 L10 12 L7 14.5" stroke="#FCC624" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="12" y1="14.5" x2="17" y2="14.5" stroke="#FCC624" stroke-width="1.8" stroke-linecap="round" class="blink"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Linux</text>
+    </g>
+  </g>
+
+  <g transform="translate(604, 46)">
+    <g class="tile" style="animation-delay:0.9s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#3FB950" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#3FB950" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="3" y="5" width="7" height="14" rx="2" fill="#3FB950" fill-opacity="0.2" stroke="#3FB950" stroke-width="1.4"/>
+          <rect x="14" y="5" width="7" height="14" rx="2" fill="#3FB950" fill-opacity="0.2" stroke="#3FB950" stroke-width="1.4"/>
+          <path d="M10 10 L14 10 M14 14 L10 14" stroke="#3FB950" stroke-width="1.8" stroke-linecap="round" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">POSIX IPC</text>
+    </g>
+  </g>
+
+  <g transform="translate(720, 46)">
+    <g class="tile" style="animation-delay:1.08s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#F05032" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#F05032" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="7" cy="6" r="2.2" fill="#F05032"/>
+          <circle cx="7" cy="18" r="2.2" fill="#F05032"/>
+          <circle cx="17" cy="10" r="2.2" fill="#F05032"/>
+          <path d="M7 8.2 V15.8 M7 12 C11 12 17 12 17 12.2" stroke="#F05032" stroke-width="1.8" stroke-linecap="round"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Git</text>
+    </g>
+  </g>
+
+  <g transform="translate(24, 126)">
+    <circle cx="5" cy="7" r="3.5" fill="#3FB950" class="pulse"/>
+    <text x="16" y="11" fill="#3FB950" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">ROBOTICS &amp; AUTONOMY</text>
+    <line x1="215" y1="7" x2="800" y2="7" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+
+  <g transform="translate(24, 150)">
+    <g class="tile" style="animation-delay:0.25s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#22D3EE" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="6" cy="6" r="2" fill="#22D3EE"/>
+          <circle cx="12" cy="6" r="2" fill="#22D3EE"/>
+          <circle cx="18" cy="6" r="2" fill="#22D3EE"/>
+          <circle cx="6" cy="12" r="2" fill="#22D3EE"/>
+          <circle cx="12" cy="12" r="2.4" fill="#3FB950" class="pulse"/>
+          <circle cx="18" cy="12" r="2" fill="#22D3EE"/>
+          <circle cx="6" cy="18" r="2" fill="#22D3EE"/>
+          <circle cx="12" cy="18" r="2" fill="#22D3EE"/>
+          <circle cx="18" cy="18" r="2" fill="#22D3EE"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">ROS 2</text>
+    </g>
+  </g>
+
+  <g transform="translate(140, 150)">
+    <g class="tile" style="animation-delay:0.43s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#3FB950" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#3FB950" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="12" cy="12" r="8.5" stroke="#3FB950" stroke-width="1.4" stroke-dasharray="3 2"/>
+          <polygon points="12,5 16,17 12,14.5 8,17" fill="#3FB950"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Nav2</text>
+    </g>
+  </g>
+
+  <g transform="translate(256, 150)">
+    <g class="tile" style="animation-delay:0.61s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="4" y="4" width="16" height="16" rx="2" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.1"/>
+          <path d="M4 10 H12 V4 M12 14 H20 M8 14 V20" stroke="#38BDF8" stroke-width="1.4"/>
+          <circle cx="15" cy="9" r="2" fill="#3FB950" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">SLAM</text>
+    </g>
+  </g>
+
+  <g transform="translate(372, 150)">
+    <g class="tile" style="animation-delay:0.79s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#A78BFA" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="12" cy="12" r="8" stroke="#A78BFA" stroke-width="1.3" stroke-opacity="0.6"/>
+          <circle cx="10" cy="10" r="1.4" fill="#A78BFA"/>
+          <circle cx="14" cy="9" r="1.4" fill="#A78BFA"/>
+          <circle cx="13" cy="14" r="1.4" fill="#A78BFA"/>
+          <circle cx="9" cy="14" r="1.4" fill="#A78BFA"/>
+          <circle cx="12" cy="12" r="2.2" fill="#C4B5FD" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">AMCL</text>
+    </g>
+  </g>
+
+  <g transform="translate(488, 150)">
+    <g class="tile" style="animation-delay:0.97s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#60A5FA" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#60A5FA" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="9" y="3" width="6" height="4.5" rx="1.2" fill="#60A5FA"/>
+          <rect x="3" y="16" width="5.5" height="4.5" rx="1.2" fill="#3FB950"/>
+          <rect x="15.5" y="16" width="5.5" height="4.5" rx="1.2" fill="#F59E0B"/>
+          <path d="M12 7.5 V11.5 M5.8 16 V11.5 H18.2 V16" stroke="#93C5FD" stroke-width="1.4"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">BehaviorTree</text>
+    </g>
+  </g>
+
+  <g transform="translate(604, 150)">
+    <g class="tile" style="animation-delay:1.15s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#FB923C" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="6" cy="12" r="2.5" fill="#FB923C"/>
+          <circle cx="18" cy="6.5" r="2.5" fill="#FB923C"/>
+          <circle cx="18" cy="17.5" r="2.5" fill="#FB923C"/>
+          <path d="M8.5 11 L15.5 7.5 M8.5 13 L15.5 16.5" stroke="#FB923C" stroke-width="1.6" stroke-dasharray="2 2" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Fast DDS</text>
+    </g>
+  </g>
+
+  <g transform="translate(720, 150)">
+    <g class="tile" style="animation-delay:1.33s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <path d="M5 12 H19 M12 7 V17" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="5" cy="12" r="2.5" stroke="#38BDF8" stroke-width="1.4" fill="#0D1117"/>
+          <circle cx="19" cy="12" r="2.5" stroke="#38BDF8" stroke-width="1.4" fill="#0D1117"/>
+          <rect x="9.5" y="9.5" width="5" height="5" rx="1.2" fill="#38BDF8"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">AirSim</text>
+    </g>
+  </g>
+
+  <g transform="translate(24, 230)">
+    <circle cx="5" cy="7" r="3.5" fill="#F78166" class="pulse"/>
+    <text x="16" y="11" fill="#F78166" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">EMBEDDED &amp; HARDWARE</text>
+    <line x1="215" y1="7" x2="800" y2="7" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+
+  <g transform="translate(24, 254)">
+    <g class="tile" style="animation-delay:0.5s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#76B900" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#76B900" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="5" y="5" width="14" height="14" rx="2.5" fill="#76B900" fill-opacity="0.2" stroke="#76B900" stroke-width="1.6"/>
+          <rect x="9" y="9" width="6" height="6" rx="1" fill="#76B900" class="pulse"/>
+          <path d="M9 2 V5 M15 2 V5 M9 19 V22 M15 19 V22 M2 9 H5 M2 15 H5 M19 9 H22 M19 15 H22" stroke="#76B900" stroke-width="1.4"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Jetson Orin</text>
+    </g>
+  </g>
+
+  <g transform="translate(140, 254)">
+    <g class="tile" style="animation-delay:0.68s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#C51A4A" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#C51A4A" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="12" cy="13.5" r="6.5" fill="#C51A4A" fill-opacity="0.24" stroke="#F43F5E" stroke-width="1.6"/>
+          <path d="M12 7 C10 4 7 4 7 6.5 C9 7.5 11 7.5 12 7 Z" fill="#3FB950"/>
+          <path d="M12 7 C14 4 17 4 17 6.5 C15 7.5 13 7.5 12 7 Z" fill="#3FB950"/>
+          <circle cx="10" cy="13" r="1.2" fill="#FDA4AF"/>
+          <circle cx="14" cy="13" r="1.2" fill="#FDA4AF"/>
+          <circle cx="12" cy="16" r="1.2" fill="#FDA4AF"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Raspberry Pi</text>
+    </g>
+  </g>
+
+  <g transform="translate(256, 254)">
+    <g class="tile" style="animation-delay:0.86s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#E7352C" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#E7352C" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="6" y="6" width="12" height="12" rx="2" fill="#E7352C" fill-opacity="0.2" stroke="#F87171" stroke-width="1.5"/>
+          <path d="M9 10 C10.8 8.5 13.2 8.5 15 10 M10.5 12.5 C11.5 11.7 12.5 11.7 13.5 12.5" stroke="#F87171" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="12" cy="15" r="1.2" fill="#F87171" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">ESP32</text>
+    </g>
+  </g>
+
+  <g transform="translate(372, 254)">
+    <g class="tile" style="animation-delay:1.04s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#00979D" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#00979D" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="4" y="7" width="16" height="10" rx="2" fill="#00979D" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="1.5"/>
+          <path d="M7 4 V7 M12 4 V7 M17 4 V7 M7 17 V20 M12 17 V20 M17 17 V20" stroke="#2DD4BF" stroke-width="1.4"/>
+          <text x="12" y="14" text-anchor="middle" fill="#5EEAD4" font-size="6.2" font-weight="700" class="mono">AVR</text>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">ATmega328P</text>
+    </g>
+  </g>
+
+  <g transform="translate(488, 254)">
+    <g class="tile" style="animation-delay:1.22s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#3FB950" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#3FB950" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="12" cy="12" r="8.5" stroke="#3FB950" stroke-opacity="0.4" stroke-width="1.2"/>
+          <circle cx="12" cy="12" r="4.5" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1"/>
+          <g class="spin-fast" style="transform-origin:12px 12px">
+            <line x1="12" y1="12" x2="12" y2="3.5" stroke="#3FB950" stroke-width="1.8" stroke-linecap="round"/>
+          </g>
+          <circle cx="12" cy="12" r="1.8" fill="#3FB950"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">LiDAR</text>
+    </g>
+  </g>
+
+  <g transform="translate(604, 254)">
+    <g class="tile" style="animation-delay:1.4s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <ellipse cx="12" cy="12" rx="8.5" ry="3.8" stroke="#38BDF8" stroke-width="1.4" transform="rotate(30 12 12)"/>
+          <ellipse cx="12" cy="12" rx="8.5" ry="3.8" stroke="#818CF8" stroke-width="1.4" transform="rotate(-30 12 12)"/>
+          <circle cx="12" cy="12" r="2.2" fill="#38BDF8" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">IMU / Gyro</text>
+    </g>
+  </g>
+
+  <g transform="translate(720, 254)">
+    <g class="tile" style="animation-delay:1.58s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#F59E0B" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="4" y="6" width="16" height="12" rx="2.5" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="3.8" stroke="#F59E0B" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="1.4" fill="#F59E0B"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">DYNAMIXEL</text>
+    </g>
+  </g>
+
+  <g transform="translate(24, 334)">
+    <circle cx="5" cy="7" r="3.5" fill="#A371F7" class="pulse"/>
+    <text x="16" y="11" fill="#A371F7" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">AI &amp; COMPUTER VISION</text>
+    <line x1="215" y1="7" x2="800" y2="7" stroke="#30363D" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+
+  <g transform="translate(24, 358)">
+    <g class="tile" style="animation-delay:0.75s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#EE4C2C" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#EE4C2C" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <path d="M12 3 C12 3 18 7.5 18 13 A 6 6 0 1 1 7.8 8.7 L9.4 10.3 A 3.8 3.8 0 1 0 15.8 13 C15.8 9.6 12 6.5 12 6.5 Z" fill="#EE4C2C"/>
+          <circle cx="15.2" cy="6.2" r="1.4" fill="#FF7B54" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">PyTorch</text>
+    </g>
+  </g>
+
+  <g transform="translate(140, 358)">
+    <g class="tile" style="animation-delay:0.93s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#5C3EE8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#5C3EE8" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <circle cx="12" cy="6.8" r="3.4" stroke="#EF4444" stroke-width="2" fill="none"/>
+          <circle cx="7.4" cy="15.2" r="3.4" stroke="#22C55E" stroke-width="2" fill="none"/>
+          <circle cx="16.6" cy="15.2" r="3.4" stroke="#3B82F6" stroke-width="2" fill="none"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">OpenCV</text>
+    </g>
+  </g>
+
+  <g transform="translate(256, 358)">
+    <g class="tile" style="animation-delay:1.11s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#76B900" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#76B900" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <polygon points="12,3 20,7.5 12,12 4,7.5" fill="#76B900" fill-opacity="0.35" stroke="#76B900" stroke-width="1.3"/>
+          <polygon points="4,7.5 12,12 12,20.5 4,16" fill="#76B900" fill-opacity="0.18" stroke="#76B900" stroke-width="1.3"/>
+          <polygon points="20,7.5 12,12 12,20.5 20,16" fill="#76B900" fill-opacity="0.25" stroke="#76B900" stroke-width="1.3"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">TensorRT</text>
+    </g>
+  </g>
+
+  <g transform="translate(372, 358)">
+    <g class="tile" style="animation-delay:1.29s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <path d="M4 8 V4 H8 M16 4 H20 V8 M20 16 V20 H16 M8 20 H4 V16" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+          <rect x="8.5" y="8.5" width="7" height="7" rx="1.2" fill="#38BDF8" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.4" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">YOLOv5/v8</text>
+    </g>
+  </g>
+
+  <g transform="translate(488, 358)">
+    <g class="tile" style="animation-delay:1.47s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#3FB950" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#3FB950" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="3" y="5" width="18" height="14" rx="3" fill="#3FB950" fill-opacity="0.15" stroke="#3FB950" stroke-width="1.5"/>
+          <polygon points="10,8.5 16,12 10,15.5" fill="#3FB950"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">GStreamer</text>
+    </g>
+  </g>
+
+  <g transform="translate(604, 358)">
+    <g class="tile" style="animation-delay:1.65s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#E2E8F0" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#E2E8F0" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <path d="M9 4 H15 M10 4 V9 L5.5 18 A 1.5 1.5 0 0 0 6.8 20 H17.2 A 1.5 1.5 0 0 0 18.5 18 L14 9 V4" stroke="#E2E8F0" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M7.5 15 H16.5" stroke="#38BDF8" stroke-width="1.5" class="pulse"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Flask</text>
+    </g>
+  </g>
+
+  <g transform="translate(720, 358)">
+    <g class="tile" style="animation-delay:1.83s">
+      <rect x="0" y="0" width="106" height="64" rx="10" fill="#161B22" stroke="#4D77CF" stroke-opacity="0.38" stroke-width="1.2"/>
+      <rect x="0" y="0" width="106" height="3" rx="1.5" fill="#4D77CF" fill-opacity="0.75"/>
+      <g transform="translate(41, 12)">
+        
+          <rect x="4" y="4" width="6.5" height="6.5" rx="1.2" fill="#4D77CF" fill-opacity="0.35" stroke="#60A5FA" stroke-width="1.3"/>
+          <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2" fill="#4D77CF" fill-opacity="0.2" stroke="#60A5FA" stroke-width="1.3"/>
+          <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2" fill="#4D77CF" fill-opacity="0.2" stroke="#60A5FA" stroke-width="1.3"/>
+          <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2" fill="#4D77CF" fill-opacity="0.35" stroke="#60A5FA" stroke-width="1.3"/>
+        
+      </g>
+      <text x="53" y="53" text-anchor="middle" fill="#E6EDF3" font-size="10.5" font-weight="600" class="mono">Tensor/NumPy</text>
+    </g>
+  </g>
+</svg>
