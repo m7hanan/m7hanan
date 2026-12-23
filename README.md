@@ -80,7 +80,7 @@ verified     = "1.56M concurrent scans (0 torn reads) · 1.44M Python mmap decod
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=m7hanan&bg_color=0D1117&color=C9D1D9&line=3FB950&point=58A6FF&area=true&area_color=3FB950&hide_border=true&custom_title=Contribution%20Telemetry" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=m7hanan&theme=github_dark" alt="Contribution Activity Graph" width="92%" />
 </p>
 
 <picture>
