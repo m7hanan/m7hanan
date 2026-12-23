@@ -4,13 +4,13 @@
 
 <p>
   <a href="https://m7hanan.github.io">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/mohamed-hanan-ibrahim-a3885b341">
-    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/in-LINKEDIN-161B22?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="mailto:m7hanan@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=F78166" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=F78166" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=m7hanan&label=VIEWS&color=3FB950&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -23,28 +23,28 @@
 
 ```toml
 [identity]
-name        = "Hanan Ibrahim"
-handle      = "m7hanan"
-role        = "Robotics R&D | Autonomous Systems | Embedded Systems | Edge AI"
-education   = "B.Eng.Tech (Hons) in Instrumentation & Automation @ University of Colombo"
-location    = "Sri Lanka"
-status      = "Final-year undergrad (Graduating Jul 2027) · Open to Robotics R&D roles"
+name         = "Hanan Ibrahim"
+handle       = "m7hanan"
+role         = "Robotics R&D | Autonomous Systems | Embedded Systems | Edge AI"
+education    = "B.Eng.Tech (Hons) in Instrumentation & Automation @ University of Colombo"
+location     = "Sri Lanka"
+status       = "Final-year undergrad (Graduating Jul 2027) · Open to Robotics R&D roles"
 
 [current_research]
-title       = "Rust Zero-Copy IPC Middleware for Robotics Sensor Data"
+title        = "Rust Zero-Copy IPC Middleware for Robotics Sensor Data"
 architecture = "POSIX Shared Memory + Concurrent Atomic Seqlock Ring Buffer"
-baseline    = "ROS 2 Jazzy / Fast DDS"
-verified    = "1.56M concurrent scans (0 torn reads) · 1.44M Python mmap decodes · 44/44 tests"
+baseline     = "ROS 2 Jazzy / Fast DDS"
+verified     = "1.56M concurrent scans (0 torn reads) · 1.44M Python mmap decodes · 44/44 tests"
 
 [experience]
-2026_intern = "Research Assistant @ Centre for Defense Research & Development (AI & real-time DAQ)"
-2025_teach  = "Robotics Instructor @ ESDA Robotics Camp (Arduino / ESP32 hardware & debugging)"
+2026_intern  = "Research Assistant @ Centre for Defense Research & Development (AI & real-time DAQ)"
+2025_teach   = "Robotics Instructor @ ESDA Robotics Camp (Arduino / ESP32 hardware & debugging)"
 
 [core_focus]
-autonomy    = ["ROS 2 Jazzy/Humble", "Nav2", "SLAM Toolbox", "AMCL", "BehaviorTree.CPP"]
-systems     = ["Rust", "C++17", "C", "Python", "Linux", "POSIX IPC", "Fast DDS"]
-hardware    = ["NVIDIA Jetson Orin", "Raspberry Pi 4", "ESP32", "LiDAR", "IMU", "OpenCR/DYNAMIXEL"]
-perception  = ["TensorRT FP16", "YOLOv5/v8", "OpenCV", "PyTorch", "GStreamer"]
+autonomy     = ["ROS 2 Jazzy/Humble", "Nav2", "SLAM Toolbox", "AMCL", "BehaviorTree.CPP"]
+systems      = ["Rust", "C++17", "C", "Python", "Linux", "POSIX IPC", "Fast DDS"]
+hardware     = ["NVIDIA Jetson Orin", "Raspberry Pi 4", "ESP32", "LiDAR", "IMU", "OpenCR/DYNAMIXEL"]
+perception   = ["TensorRT FP16", "YOLOv5/v8", "OpenCV", "PyTorch", "GStreamer"]
 ```
 
 ---
